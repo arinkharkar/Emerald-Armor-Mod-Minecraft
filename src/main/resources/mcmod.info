@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "emeraldarmor",
+    "name": "Emerald Armor and Tools",
+    "description": "Adds emerald tools and armor to Minecraft.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "authorList": ["Arin Kharkar"],
+    "credits": "",
+    "logoFile": "",
+    "url": "",
+    "updateUrl": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
