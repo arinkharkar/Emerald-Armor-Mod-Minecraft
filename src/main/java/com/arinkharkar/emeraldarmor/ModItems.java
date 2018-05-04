@@ -18,7 +18,7 @@ public final class ModItems {
     private static final ToolMaterial EMERALD_TOOL = EnumHelper.addToolMaterial(
             "EMERALD", 3, 1800, 9.0F, 3.5F, 14);
     private static final ArmorMaterial EMERALD_ARMOR = EnumHelper.addArmorMaterial(
-            "EMERALD", "emeraldarmor:emerald", 33, new int[] {3, 7, 6, 3}, 14,
+            "EMERALD", "emeraldarmor:emerald", 36, new int[] {3, 8, 6, 3}, 14,
             SoundEvent.REGISTRY.getObject(new net.minecraft.util.ResourceLocation("item.armor.equip_diamond")));
 
     public static Item emeraldSword;
