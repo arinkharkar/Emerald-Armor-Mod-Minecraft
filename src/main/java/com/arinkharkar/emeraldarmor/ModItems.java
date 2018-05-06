@@ -1,6 +1,7 @@
 package com.arinkharkar.emeraldarmor;
 
 import net.minecraft.init.Items;
+import net.minecraft.creativetab.CreativeTabs;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemArmor;
 import net.minecraft.item.ItemAxe;
@@ -62,6 +63,8 @@ public final class ModItems {
 
     private static Item item(Item item, String name) {
         item.setUnlocalizedName(EmeraldArmorMod.MOD_ID + ":" + name);
+        item.setCreativeTab(name.contains("helmet") || name.contains("chestplate") || name.contains("leggings") || name.contains("boots")
+                ? CreativeTabs.tabCombat : CreativeTabs.tabTools);
         GameRegistry.registerItem(item, name);
         return item;
     }
