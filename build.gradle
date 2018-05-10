@@ -25,3 +25,11 @@ processResources {
     }
     from(sourceSets.main.resources.srcDirs) { exclude 'mcmod.info' }
 }
+
+jar {
+    manifest {
+        attributes 'Specification-Title': 'Emerald Armor and Tools',
+                   'Specification-Vendor': 'Arin Kharkar',
+                   'Implementation-Version': version
+    }
+}
