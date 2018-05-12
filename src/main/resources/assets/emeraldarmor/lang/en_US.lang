@@ -7,3 +7,5 @@ item.emeraldarmor:emerald_helmet.name=Emerald Helmet
 item.emeraldarmor:emerald_chestplate.name=Emerald Chestplate
 item.emeraldarmor:emerald_leggings.name=Emerald Leggings
 item.emeraldarmor:emerald_boots.name=Emerald Boots
+
+tile.emeraldarmor:emerald_ore.name=Emerald Ore
