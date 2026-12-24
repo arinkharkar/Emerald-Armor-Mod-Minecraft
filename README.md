@@ -6,12 +6,12 @@ Emerald gear is a little better than diamond gear. The tools last longer, mine f
 
 ## Emerald tools
 
-| Sword | Pickaxe | Axe | Shovel | Hoe |
-| --- | --- | --- | --- | --- |
-| <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_sword.png" width="48" alt="Emerald Sword"> | <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_pickaxe.png" width="48" alt="Emerald Pickaxe"> | <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_axe.png" width="48" alt="Emerald Axe"> | <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_shovel.png" width="48" alt="Emerald Shovel"> | <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_hoe.png" width="48" alt="Emerald Hoe"> |
+These are the familiar diamond tool shapes recolored green.
+
+![Emerald sword, pickaxe, axe, shovel, and hoe](docs/readme-images/emerald-tools.png)
 
 ## Emerald armor
 
-| Helmet | Chestplate | Leggings | Boots |
-| --- | --- | --- | --- |
-| <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_helmet.png" width="48" alt="Emerald Helmet"> | <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_chestplate.png" width="48" alt="Emerald Chestplate"> | <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_leggings.png" width="48" alt="Emerald Leggings"> | <img src="src/main/resources/assets/emeraldarmor/textures/items/emerald_boots.png" width="48" alt="Emerald Boots"> |
+These are the familiar diamond armor shapes recolored green.
+
+![Emerald helmet, chestplate, leggings, and boots](docs/readme-images/emerald-armor.png)
